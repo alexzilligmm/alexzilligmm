@@ -16,7 +16,7 @@ I'm the lead developer of [**Perseus**](https://github.com/gladia-research-group
   - [📄 Functional Task Singular Vectors](https://arxiv.org/abs/2611.35082), ICLR 2027
   - [📄 MASS](https://arxiv.org/abs/2504.05342), ICLR 2026 ([💻 code](https://github.com/crisostomi/mass))
 - **Quantization**
-  - [📄 Zero-Shot Quantization via Weight-Space Arithmetic](https://arxiv.org/abs/2604.03420), NeurIPS 2026
+  - [📄 Zero-Shot Quantization via Weight-Space Arithmetic](https://arxiv.org/abs/2604.03420), NeurIPS 2026 ([💻 code](https://github.com/gladia-research-group/qat-transfer))
 
 I also worked on:
 - **Image Segmentation** with **SAM2**, my Master's thesis at **Technische Universität München 🇩🇪** ([💻 code](https://github.com/alexzilligmm/efficientsam2))
